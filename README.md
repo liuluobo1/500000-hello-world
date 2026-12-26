@@ -378,3 +378,9 @@ A：启动问答第 1 项就是。
 ```
 hello world
 ```
+
+---
+
+## 许可证
+
+本项目以 [MIT + No Capture License 1.1（MITNC-1.1）](LICENSE) 许可发布。MITNC-1.1 是 source-available 许可，不是 OSI 认证的开源许可证。
